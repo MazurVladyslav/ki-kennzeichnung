@@ -1,0 +1,44 @@
+{
+  "name": "ki-kennzeichnung",
+  "version": "1.0.0",
+  "description": "Muss ein Text, Bild, Video, Ton, Chatbot oder Telefonassistent als KI gekennzeichnet werden? Entscheidungslogik nach Art. 50 KI-Verordnung (EU AI Act) mit fertigen Hinweistexten, ohne Abhängigkeiten.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./rules": "./src/rules.js",
+    "./vorlagen": "./src/vorlagen.js",
+    "./fragen": "./src/fragen.js"
+  },
+  "bin": {
+    "ki-kennzeichnung": "./bin/ki-kennzeichnung.js"
+  },
+  "files": ["src", "bin"],
+  "scripts": {
+    "test": "node --test",
+    "tabelle": "node scripts/tabelle.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ki-kennzeichnung",
+    "kennzeichnungspflicht",
+    "ki-verordnung",
+    "eu-ai-act",
+    "ai-act",
+    "artikel-50",
+    "transparenz",
+    "deepfake",
+    "chatbot",
+    "ai-label",
+    "dsgvo"
+  ],
+  "author": "Vlad Mazur (https://vladmazur.de/)",
+  "homepage": "https://vladmazur.de/ki-kennzeichnung/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MazurVladyslav/ki-kennzeichnung.git"
+  },
+  "bugs": "https://github.com/MazurVladyslav/ki-kennzeichnung/issues",
+  "license": "MIT"
+}
